@@ -46,11 +46,14 @@ npx json-server --watch data/db.json --port 8000
 
 npm run dev
 ```
+---
 
 ## 📸 Screenshots
 ![Home Page](./Image/Blog-app.png)
 
-# 🤝 Contributing
+---
+
+## 🤝 Contributing
 
 Contributions, issues, and feature requests are welcome!
 Feel free to open a PR or raise an issue.
